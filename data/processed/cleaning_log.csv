@@ -1,0 +1,11 @@
+Bảng,Thao tác,Lý do,Số dòng trước,Số dòng sau
+Games,Điền Unknown cho 3 cột,Giữ lại game thiếu thông tin,1500,1500
+Games,Chuyển kiểu ngày phát hành,Chuẩn hóa ngày tháng,1500,1500
+Games,Đổi AppID thành appid,Thống nhất khóa ghép bảng,1500,1500
+Summary,Giữ giá trị thiếu và 0 đánh giá,Không suy diễn dữ liệu,1500,1500
+Summary,Chuyển số lượt đánh giá sang Int64,Đúng kiểu số nguyên,1500,1500
+Reviews,Xóa cột author_num_games_owned,Thiếu 100% dữ liệu,180294,180294
+Reviews,Giữ 351 giá trị thời gian chơi thiếu,Không suy diễn dữ liệu,180294,180294
+Reviews,Chuyển 100 giá trị thời gian chơi thành NaN,Không nhất quán về thời gian,180294,180294
+Cả 3 bảng,Không xóa dòng trùng,Không phát hiện trùng lặp,183294,183294
+Cả 3 bảng,Không loại bỏ ngoại lai theo IQR,Chưa có căn cứ xác định dữ liệu sai,183294,183294
