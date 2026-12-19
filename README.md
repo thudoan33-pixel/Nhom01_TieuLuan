@@ -1,4 +1,4 @@
-﻿**STEAM MARKETING ANALYSIS - NHÓM 05**
+﻿**STEAM MARKETING ANALYSIS - NHÓM 01**
 
 **1. Giới thiệu đề tài**
 
@@ -6,8 +6,6 @@ Phân tích các yếu tố giá bán và đặc điểm sản phẩm ảnh hư�
 
 **2. Nguồn dữ liệu**
 
-Do dung lượng dữ liệu lớn, file dataset gốc từ Kaggle được lưu tại đây:
-[Tải original_dataset.csv trên Google Drive](https://drive.google.com/drive/folders/1GwZ0EzQkf0w1ZVqQdZBMWnU9wi7Ep074)
 - Dataset 1: Dữ liệu game từ Kaggle, lấy mẫu 1.500 game.
 - Dataset 2: Dữ liệu đánh giá người chơi từ Steam API.
 
