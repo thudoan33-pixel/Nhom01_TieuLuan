@@ -19,6 +19,7 @@ Phân tích các yếu tố giá bán và đặc điểm sản phẩm ảnh hư�
 - 04_mo_hinh.ipynb: Hồi quy, phân lớp và phân cụm.
 - utils.py: Các hàm hỗ trợ.
 - requirements.txt: Danh sách thư viện.
+- data_url.txt: file gốc từ Kaggle.
 - README.md: Hướng dẫn sử dụng.
 
 **4. Yêu cầu môi trường**
